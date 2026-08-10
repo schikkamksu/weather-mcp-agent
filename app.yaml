@@ -1,0 +1,12 @@
+command:
+  - "python"
+  - "weather_mcp_server.py"
+
+# Environment variables
+env:
+  - name: DATABRICKS_APP_PORT
+    value: "8000"
+  - name: DATABRICKS_APP_HOST
+    value: "0.0.0.0"
+
+# Dependencies installed from requirements.txt automatically
